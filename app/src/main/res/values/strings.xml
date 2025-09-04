@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ciclo de Vida</string>
+    
+    <string name="perfil_title">Perfil</string>
+    <string name="nome_completo">Nome Completo</string>
+    <string name="email">E-mail</string>
+    <string name="proximo">Próximo</string>
+    
+    <string name="endereco_title">Endereço</string>
+    <string name="rua">Rua</string>
+    <string name="cidade">Cidade</string>
+    <string name="voltar">Voltar</string>
+    
+    <string name="preferencias_title">Preferências</string>
+    <string name="newsletter">Receber newsletter</string>
+    <string name="tema">Tema</string>
+    <string name="tema_claro">Claro</string>
+    <string name="tema_escuro">Escuro</string>
+    
+    <string name="resumo_title">Resumo</string>
+    <string name="editar_perfil">Editar Perfil</string>
+    <string name="finalizar">Finalizar</string>
+    <string name="salvo_sucesso">Salvo com sucesso!</string>
+    
+    <string name="nome_label">Nome: %1$s</string>
+    <string name="email_label">E-mail: %1$s</string>
+    <string name="rua_label">Rua: %1$s</string>
+    <string name="cidade_label">Cidade: %1$s</string>
+    <string name="newsletter_label">Newsletter: %1$s</string>
+    <string name="tema_label">Tema: %1$s</string>
+</resources>

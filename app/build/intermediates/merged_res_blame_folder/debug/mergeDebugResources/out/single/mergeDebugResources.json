@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/layout_activity_perfil.xml.flat",
+        "source": "com.example.ciclodevida.app-main-33:/layout/activity_perfil.xml"
+    },
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.ciclodevida.app-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.ciclodevida.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.ciclodevida.app-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/layout_activity_preferencias.xml.flat",
+        "source": "com.example.ciclodevida.app-main-33:/layout/activity_preferencias.xml"
+    },
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/xml_backup_rules.xml.flat",
+        "source": "com.example.ciclodevida.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/layout_activity_resumo.xml.flat",
+        "source": "com.example.ciclodevida.app-main-33:/layout/activity_resumo.xml"
+    },
+    {
+        "merged": "com.example.ciclodevida.app-debug-31:/layout_activity_endereco.xml.flat",
+        "source": "com.example.ciclodevida.app-main-33:/layout/activity_endereco.xml"
+    }
+]
